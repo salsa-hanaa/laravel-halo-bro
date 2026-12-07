@@ -7,6 +7,13 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
+Nama:  Salsabila Hana Adniah
+NRP: 5025251191
+Kelas: PBKK C
+
+<img width="610" height="281" alt="image" src="https://github.com/user-attachments/assets/fa25e512-94a5-4612-abb3-523293a78df6" />
+
+
 ## About Laravel
 
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
